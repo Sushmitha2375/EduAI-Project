@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Quiz Result</title>
+
+<style>
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #4facfe, #00f2fe);
+}
+
+.container {
+    width: 420px;
+    margin: 80px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0px 6px 20px rgba(0,0,0,0.2);
+}
+
+h2 { color: #333; }
+
+.score {
+    font-size: 32px;
+    margin: 15px 0;
+    font-weight: bold;
+}
+
+.weak { color: red; }
+.average { color: orange; }
+.strong { color: green; }
+
+.info { font-size: 16px; margin: 5px 0; }
+
+button {
+    margin-top: 20px;
+    padding: 12px;
+    width: 100%;
+    background: #4facfe;
+    color: white;
+    border: none;
+    border-radius: 8px;
+}
+
+button:hover { background: #00c6ff; }
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>🎯 Quiz Result</h2>
+
+<p class="info"><b>Name:</b> {{name}}</p>
+<p class="info"><b>Subject:</b> {{subject}}</p>
+
+<div class="score">
+{{score}} / {{total}}
+</div>
+
+<div class="
+{% if level=='Weak' %}weak
+{% elif level=='Average' %}average
+{% else %}strong
+{% endif %}
+">
+<b>Level:</b> {{level}}
+</div>
+
+<p class="info">{{suggestion}}</p>
+
+<!-- ✅ ADD RECOMMENDATION HERE -->
+<p class="info"><b>Recommendation:</b> {{recommendation}}</p>
+
+<a href="/dashboard?name={{name}}">
+<button>📊 Go to Dashboard</button>
+</a>
+
+</div>
+
+</body>
+</html>

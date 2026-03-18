@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>EduAI</title>
+<style>
+body{font-family:Arial;background:linear-gradient(to right,#4facfe,#00f2fe);height:100vh;display:flex;justify-content:center;align-items:center;}
+.box{background:white;padding:30px;border-radius:12px;width:320px;text-align:center;}
+input,select{width:90%;padding:10px;margin:10px 0;}
+button{width:100%;padding:10px;background:#4facfe;color:white;border:none;}
+</style>
+</head>
+<body>
+<div class="box">
+<h2>EduAI</h2>
+<form action="/quiz">
+<input name="name" placeholder="Enter name" required>
+<select name="subject">
+<option value="math">Math</option>
+<option value="science">Science</option>
+<option value="english">English</option>
+</select>
+<input name="topic" placeholder="Enter topic" required>
+<button>Start Quiz</button>
+</form>
+</div>
+</body>
+</html>

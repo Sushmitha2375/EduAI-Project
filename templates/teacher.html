@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Teacher Dashboard</title>
+
+<style>
+body{font-family:Arial;background:#eef2f7;}
+.container{width:800px;margin:40px auto;background:white;padding:20px;border-radius:12px;}
+table{width:100%;border-collapse:collapse;}
+th,td{padding:10px;border-bottom:1px solid #ddd;text-align:center;}
+th{background:#4facfe;color:white;}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>🎓 Teacher Dashboard</h2>
+
+<table>
+
+<tr>
+<th>Name</th>
+<th>Subject</th>
+<th>Score</th>
+<th>Level</th>
+</tr>
+
+{% for row in data %}
+<tr>
+<td>{{row[0]}}</td>
+<td>{{row[1]}}</td>
+<td>{{row[2]}}</td>
+<td>{{row[3]}}</td>
+</tr>
+{% endfor %}
+
+</table>
+
+</div>
+
+</body>
+</html>
